@@ -353,7 +353,7 @@
 - [The Unarchiver](https://theunarchiver.com/) - Unarchive many different kinds of archive files. ![Freeware][Freeware Icon]
 - [Wineskin](https://github.com/Gcenx/WineskinServer) - Run Windows applications and games on your Mac. [![Open-Source Software][OSS Icon]](https://github.com/Gcenx/WineskinServer) ![Freeware][Freeware Icon]
 - [ZipGaga](https://www.catgaga.com/zipgaga/zipgaga.html) - Archive and file toolkit for Finder's right-click menu: browse, extract and create archives across 50 formats including RAR, 7z and VM disk images, with AES-256 encryption.
-- 
+
 ### Video
 
 - [HandBrake](https://handbrake.fr/) - High performance video encoding and conversion tools with a nice GUI. [![Open-Source Software][OSS Icon]](https://github.com/HandBrake/HandBrake)
